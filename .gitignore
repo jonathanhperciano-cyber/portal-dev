@@ -1,0 +1,9 @@
+# Arquivos temporários
+*.tmp
+*.log
+
+# Configurações pessoais do VS Code
+.vscode/
+
+# Dependências
+node_modules/
