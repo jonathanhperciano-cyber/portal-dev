@@ -16,3 +16,5 @@ O Portal Dev é uma página simples criada com HTML e CSS.
 ## Autor
 
 Jonathan
+
+Projeto em desenvolvimento.
